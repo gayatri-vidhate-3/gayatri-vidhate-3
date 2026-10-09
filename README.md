@@ -2,7 +2,8 @@
  
   I'm Gayatri Vidhate  👩🏻‍💻 </h1>
 
-![GitHub followers](https://img.shields.io/github/followers/gayatri-vidhate-3?style=social)
+<!-- ![GitHub followers](https://img.shields.io/github/followers/gayatri-vidhate-3?style=social) -->
+
 
 ![GitHub Views](https://komarev.com/ghpvc/?username=gayatri-vidhate-3)
 
