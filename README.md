@@ -19,8 +19,6 @@
 
 <p align="center"> <img src="https://digitalcreativemind.com/wp-content/uploads/2021/06/Analytics_amp_Data_Science.gif" /> </p>
 
-<p align="center"> <img src="https://digitalcreativemind.com/wp-content/uploads/2021/06/Analytics_amp_Data_Science.gif" /> </p>
-
 
 
 - 🌱 I’m continuously learning and updating the skills in **Python, Data Science, ML, NLP, GenAI, AgenticAI, Multimodal AI**
