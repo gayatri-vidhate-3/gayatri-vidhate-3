@@ -9,8 +9,6 @@
 
 <h3 align="center">A Passionate Data Scientist, ML Engineer, NLP Engineer and GenAI Engineer </h3>
 
-<h3 align="center">A Passionate Data Scientist, ML Engineer, NLP Engineer and GenAI Engineer </h3>
-
 <!-- ⬇️ PASTE THIS BLOCK HERE ⬇️ -->
 <p align="center">
   <a href="https://gayatri-vidhate.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-gayatri--vidhate.vercel.app-4f46e5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
