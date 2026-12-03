@@ -9,6 +9,18 @@
 
 <h3 align="center">A Passionate Data Scientist, ML Engineer, NLP Engineer and GenAI Engineer </h3>
 
+<h3 align="center">A Passionate Data Scientist, ML Engineer, NLP Engineer and GenAI Engineer </h3>
+
+<!-- ⬇️ PASTE THIS BLOCK HERE ⬇️ -->
+<p align="center">
+  <a href="https://gayatri-vidhate.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-gayatri--vidhate.vercel.app-4f46e5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://huggingface.co/gayatrividhate" target="_blank"><img src="https://img.shields.io/badge/Hugging_Face-gayatrividhate-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
+  <a href="mailto:gayatri.vidhate.gv@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+<!-- ⬆️ END ⬆️ -->
+
+<p align="center"> <img src="https://digitalcreativemind.com/wp-content/uploads/2021/06/Analytics_amp_Data_Science.gif" /> </p>
+
 <p align="center"> <img src="https://digitalcreativemind.com/wp-content/uploads/2021/06/Analytics_amp_Data_Science.gif" /> </p>
 
 
